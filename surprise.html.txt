@@ -1,0 +1,159 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>For Someone Special</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+text-align:center;
+background:linear-gradient(135deg,#ffd6e7,#ffffff);
+overflow-x:hidden;
+}
+
+h1{
+font-size:50px;
+color:#ff4d88;
+margin-top:40px;
+}
+
+.subtitle{
+font-size:20px;
+margin-bottom:20px;
+}
+
+.slider{
+width:320px;
+margin:auto;
+overflow:hidden;
+border-radius:20px;
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+.slides{
+display:flex;
+width:1280px;
+animation:slide 12s infinite;
+}
+
+.slides img{
+width:320px;
+}
+
+@keyframes slide{
+0%{transform:translateX(0);}
+25%{transform:translateX(-320px);}
+50%{transform:translateX(-640px);}
+75%{transform:translateX(-960px);}
+100%{transform:translateX(0);}
+}
+
+.message{
+max-width:600px;
+margin:auto;
+font-size:22px;
+padding:40px;
+line-height:1.7;
+}
+
+.footer{
+font-size:28px;
+color:#ff4d88;
+padding:40px;
+}
+
+/* hearts */
+
+.heart{
+position:fixed;
+top:-10px;
+animation:fall 6s linear infinite;
+}
+
+@keyframes fall{
+0%{
+transform:translateY(-10px);
+opacity:1;
+}
+100%{
+transform:translateY(100vh);
+opacity:0;
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>For Someone Special</h1>
+
+<div class="subtitle">
+You make my world brighter ❤️
+</div>
+
+<div class="slider">
+<div class="slides">
+
+<img src="https://chat.openai.com/cdn-cgi/imagedelivery/FBEB846C-C9BB-453B-A226-500FFF67E005/public">
+<img src="https://chat.openai.com/cdn-cgi/imagedelivery/C2B15152-8363-47C0-AD34-240B284DCDF4/public">
+<img src="https://chat.openai.com/cdn-cgi/imagedelivery/6C89F81B-1189-45AC-9E64-7ED94B9DCDA6/public">
+<img src="https://chat.openai.com/cdn-cgi/imagedelivery/BE26EE86-FF26-4C7C-9C6D-36D4D9781D1D/public">
+
+</div>
+</div>
+
+<br>
+
+<iframe width="300" height="170"
+src="https://www.youtube.com/embed/wJex6piMxKA?autoplay=1&loop=1"
+frameborder="0"
+allow="autoplay">
+</iframe>
+
+<div class="message">
+
+ขอบคุณที่เกิดมาให้รักนะคะ ❤️  
+
+ลักยิ้มของหนู  
+อยู่ให้หนูรักแบบนี้นานๆนะคะ  
+
+หนูชอบทุกเวลาที่เราอยู่ด้วยกัน  
+มันเป็นความสุขเล็กๆ ที่มีความสุขมากเลยค่ะ
+
+</div>
+
+<div class="footer">
+รักนะคะ ❤️
+</div>
+
+<script>
+
+function createHeart(){
+
+const heart=document.createElement("div");
+
+heart.className="heart";
+heart.innerHTML="❤️";
+
+heart.style.left=Math.random()*100+"vw";
+heart.style.fontSize=(Math.random()*20+10)+"px";
+
+document.body.appendChild(heart);
+
+setTimeout(()=>{
+heart.remove();
+},6000)
+
+}
+
+setInterval(createHeart,300)
+
+</script>
+
+</body>
+</html>
